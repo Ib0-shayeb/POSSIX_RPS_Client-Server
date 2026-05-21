@@ -29,15 +29,15 @@ make
 
 2. **Connect Client 1**  
     Open a second terminal and connect to the server's IP.
-
+    ```
     ./rpsClient 127.0.0.1
-
+    ```
 3. **Connect Client 2**
 
     Open a third terminal and connect.
 
-
+    ```
     ./rpsClient 127.0.0.1
-
+    ```
 
 Once both clients are connected, the game will prompt you for your moves. The server calculates the winner, distributes the results, and safely closes the connections.
