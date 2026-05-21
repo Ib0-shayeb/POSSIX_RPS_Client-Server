@@ -12,34 +12,30 @@ This project demonstrates secure network programming practices, moving beyond ba
 
 ## Compilation
 
-The project uses a shared utility file (`net_utils.c`) for network operations. Compile the server and client separately:
+```
+make
+```
 
+## How to Play
 
-# Compile the server
-gcc server.c net_utils.c -o rpsServer
-
-# Compile the client
-gcc client.c net_utils.c -o rpsClient
-
-How to Play
-
-    Start the Server
+1. **Start the Server**
 
     The server requires an IP address to bind to. Use localhost for testing.
-    Bash
 
+    ```
     ./rpsServer 127.0.0.1
+    ```
 
 
 2. **Connect Client 1**  
-   Open a second terminal and connect to the server's IP.
-   ```bash
-   ./rpsClient 127.0.0.1
+    Open a second terminal and connect to the server's IP.
 
-    Connect Client 2
+    ./rpsClient 127.0.0.1
+
+3. **Connect Client 2**
 
     Open a third terminal and connect.
-    Bash
+
 
     ./rpsClient 127.0.0.1
 
